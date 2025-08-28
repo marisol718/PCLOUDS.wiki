@@ -1,4 +1,4 @@
-# PIA (PCLOUDS)
+# PIA PCLOUDS
 ## Resumen
 Esta propuesta detalla el desarrollo de una estación meteorológica inteligente
 diseñada específicamente para estudiantes de secundaria de la Institución
