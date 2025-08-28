@@ -1,11 +1,10 @@
-# PIA PCLOUDS
-## Resumen
+# Resumen
 Esta propuesta detalla el desarrollo de una estación meteorológica inteligente
 diseñada específicamente para estudiantes de secundaria de la Institución
 Educativa República de Uruguay en la Comuna 5 de Medellín, con el objetivo
 principal de sensibilizar sobre el cambio climático mediante recopilación y
 visualización de datos ambientales locales visibles en la página web del proyecto.
-## Problema
+# Problema
 El proyecto de Estación Meteorológica Inteligente en la Institución Educativa
 República de Uruguay busca solucionar la necesidad de sensibilizar y educar a los
 estudiantes de secundaria sobre el cambio climático a partir de datos ambientales
