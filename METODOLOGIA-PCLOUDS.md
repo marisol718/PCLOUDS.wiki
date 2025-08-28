@@ -32,11 +32,3 @@ talleres, análisis).
 sensibilización sobre cambio climático.
 ● Ajustes técnicos y pedagógicos según resultados y retroalimentación.
 ● Elaboración del informe final de proyecto con conclusiones y recomendaciones.
-#Enfoque Metodológico
-● Metodología descriptiva y experimental: Para conocer el contexto ambiental y
-validar el funcionamiento del prototipo mediante la recolección y análisis de datos
-reales
-● Interdisciplinariedad: Integrar conocimientos de ciencias naturales, tecnología y
-educación ambiental para lograr un aprendizaje significativo
-● Participación activa: Involucrar a los estudiantes en la toma de datos y análisis
-para fomentar competencias científicas, digitales y ciudadanas
