@@ -10,7 +10,6 @@ presión, calidad del aire, lluvia, etc.) y plataforma digital.
 ● Estudio del sitio de instalación en la institución educativa para asegurar
 condiciones adecuadas según normas internacionales (OMM).
 ● Planificación del cronograma detallado para las siguientes fases.
-
 ## Fase 2: Diseño y Desarrollo del Prototipo (Mes 2 y 3)
 ● Diseño electrónico y programación del prototipo de la estación meteorológica,
 utilizando microcontroladores (microbit).
@@ -19,7 +18,6 @@ utilizando microcontroladores (microbit).
 o página web).
 ● Pruebas iniciales de funcionamiento y calibración de sensores para asegurar
 precisión.
-
 ## Fase 3: Implementación y Capacitación (Mes 4)
 ● Instalación definitiva de la estación meteorológica en la institución educativa.
 ● Capacitación a estudiantes y docentes sobre uso, mantenimiento y recolección de
@@ -34,7 +32,6 @@ talleres, análisis).
 sensibilización sobre cambio climático.
 ● Ajustes técnicos y pedagógicos según resultados y retroalimentación.
 ● Elaboración del informe final de proyecto con conclusiones y recomendaciones.
-
 #Enfoque Metodológico
 ● Metodología descriptiva y experimental: Para conocer el contexto ambiental y
 validar el funcionamiento del prototipo mediante la recolección y análisis de datos
